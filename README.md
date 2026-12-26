@@ -1,7 +1,7 @@
 <a href="https://bogom.ru/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="profile.png">
-    <img width="100%" src="profile.gif" alt="BOGOM — particles take the shape of a robot dog, an arm, a humanoid and an android avatar">
+    <img width="100%" src="profile.svg" alt="BOGOM">
   </picture>
 </a>
 
